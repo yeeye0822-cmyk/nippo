@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>개인정보처리방침 · NIPPO</title>
+<meta name="description" content="NIPPO 개인정보처리방침 — 회원가입·서버 DB 없음, 브라우저 localStorage 저장, 외부 API, 제3자 광고 쿠키 및 제휴 링크 안내.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://yeeye0822-cmyk.github.io/nippo/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NIPPO">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="개인정보처리방침 · NIPPO">
+<meta property="og:description" content="NIPPO 개인정보처리방침 — 회원가입·서버 DB 없음, 브라우저 localStorage 저장, 외부 API, 제3자 광고 쿠키 및 제휴 링크 안내.">
+<meta property="og:url" content="https://yeeye0822-cmyk.github.io/nippo/privacy.html">
+<meta property="og:image" content="https://yeeye0822-cmyk.github.io/nippo/assets/home-tokyo-tower.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f7f8">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#10151b">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/nippo-icon.png">
+<style>
+:root{--bg:#f6f7f8;--surface:#ffffff;--ink:#1a222c;--muted:#5c6773;--line:#dde3e9;--accent:#cf3527;--accent-ink:#ffffff;--indigo:#24407c}
+@media (prefers-color-scheme:dark){:root{--bg:#10151b;--surface:#1a222c;--ink:#e9eef4;--muted:#9aa8b6;--line:#2a3542;--accent:#ff6a55;--accent-ink:#1a0f0c;--indigo:#8fb0e8}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),0px)}
+a{color:var(--indigo)}
+.doc-head{max-width:860px;margin:0 auto;padding:20px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.doc-brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.doc-brand img{width:38px;height:38px;border-radius:11px;box-shadow:0 1px 4px rgba(26,34,44,.16)}
+.doc-brand b{display:block;font-size:19px;font-weight:900;letter-spacing:.04em;line-height:1.1}
+.doc-brand small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+.doc-back{margin-left:auto;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);
+  border-radius:999px;background:var(--surface);color:var(--ink);font-size:13px;font-weight:700;text-decoration:none}
+.doc-back:hover{border-color:var(--accent)}
+.doc{max-width:860px;margin:0 auto;padding:8px 22px 40px}
+.doc-kicker{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--accent);margin-bottom:8px}
+.doc h1{margin:0 0 6px;font-size:30px;line-height:1.25;font-weight:800;letter-spacing:-.01em}
+.doc-updated{margin:0 0 18px;color:var(--muted);font-size:13px;font-weight:600}
+.policy-prose{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px;font-size:15px;line-height:1.75;font-weight:500;word-break:keep-all;overflow-wrap:anywhere}
+.policy-prose h3{margin:22px 0 6px;font-size:16px;font-weight:800;line-height:1.4}
+.policy-prose h3:first-child{margin-top:0}
+.policy-prose p{margin:0 0 10px;opacity:.92}
+.policy-prose p:last-child{margin-bottom:0}
+.policy-prose ul{margin:6px 0 10px;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.policy-prose li{opacity:.92}
+.policy-prose a{font-weight:700;text-underline-offset:2px}
+.policy-prose .policy-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;margin:4px 0 8px;
+  padding:12px 26px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-size:15.5px;font-weight:800;text-decoration:none}
+.policy-prose .policy-cta:hover{filter:brightness(1.06)}
+.policy-prose .policy-note{margin:12px 0 4px;padding:14px 16px;border-radius:13px;background:var(--bg);border:1px solid var(--line);font-size:14px;line-height:1.65}
+.policy-prose .policy-note > b{display:block;margin-bottom:4px;font-size:13px;color:var(--muted);letter-spacing:.02em}
+.policy-prose .policy-note ul{margin:0;padding-left:18px}
+.policy-prose .policy-meta{margin-top:14px;color:var(--muted);font-size:13px;font-weight:600;opacity:1}
+.doc-foot{max-width:860px;margin:0 auto;padding:18px 22px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;font-weight:600}
+.doc-foot nav{display:flex;flex-wrap:wrap;gap:4px 14px;margin-bottom:8px}
+.doc-foot a{color:var(--muted);text-decoration:none;font-weight:700;padding:6px 2px}
+.doc-foot a:hover{color:var(--ink);text-decoration:underline}
+.doc-foot p{margin:0}
+@media (max-width:600px){
+  .doc-head{padding:16px 16px}
+  .doc{padding:6px 14px 30px}
+  .doc h1{font-size:24px}
+  .policy-prose{padding:16px 15px;font-size:14px;line-height:1.7}
+  .policy-prose .policy-cta{display:flex;width:100%;padding:12px 16px}
+  .doc-foot{padding:16px 16px 32px}
+}
+</style>
+</head>
+<body>
+<header class="doc-head">
+  <a class="doc-brand" href="./" aria-label="NIPPO 홈"><img src="assets/nippo-icon-96.png" alt="" width="38" height="38"><span><b>NIPPO</b><small>일본에 대한 모든것</small></span></a>
+  <a class="doc-back" href="./">← 사이트로 돌아가기</a>
+</header>
+<main class="doc">
+  <span class="doc-kicker">PRIVACY POLICY</span>
+  <h1>개인정보처리방침</h1>
+  <p class="doc-updated">시행일 2026년 12월 26일</p>
+  <div class="policy-prose"><p>NIPPO는 회원가입도, 서버 데이터베이스도 없는 정적 정보 사이트예요. 아래에서 어떤 정보가 어디에 저장되고, 어떤 외부 서비스가 쓰이는지 안내해요.</p>
+<h3>1. 수집하는 개인정보</h3>
+<p>NIPPO는 이름·전화번호·이메일 주소 등 이용자를 식별할 수 있는 개인정보를 직접 수집하지 않으며, 계정·로그인 기능을 운영하지 않아요.</p>
+<h3>2. 브라우저에만 저장되는 정보 (localStorage)</h3>
+<p>찜한 곳, 여행 메모, 계획한 일정, 일본 전국 현 도장깨기, 저장한 일본어, 화면 설정 등 이용자가 입력한 정보는 <b>이용자 기기의 브라우저 localStorage</b>에만 저장돼요. 서버로 전송되지 않으며, 브라우저 데이터를 삭제하면 함께 지워져요. 공유 링크(#share=)로 전달되는 일정은 링크 문자열 자체에 담겨 전달될 뿐 운영자가 따로 보관하지 않아요.</p>
+<h3>3. 외부 서비스·API 호출</h3>
+<p>환율, 날씨, 뉴스, 주가·지수 정보를 보여주기 위해 외부 공개 API(환율·날씨·뉴스 제공처 등)에 접속해요. 이 과정에서 이용자의 IP 주소·브라우저 정보 등 일반적인 접속 정보가 해당 사업자에게 전달될 수 있어요. J-POP 미리듣기와 재생은 Spotify 임베드 플레이어를 통해 제공되며, 재생할 때는 Spotify의 개인정보처리방침과 쿠키 정책이 적용돼요. 지도는 지도 라이브러리를 통해 표시돼요.</p>
+<h3>4. 제3자 광고와 쿠키 (Google AdSense 등)</h3>
+<p>NIPPO는 운영 비용을 위해 Google AdSense 등 제3자 광고 서비스를 이용할 수 있어요. 제3자 광고 제공자(Google 포함)는 이용자의 이전 방문 기록을 바탕으로 맞춤 광고를 게재하기 위해 쿠키를 사용할 수 있어요.</p>
+<ul>
+<li>Google의 광고 쿠키 사용을 거부하려면 <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있어요.</li>
+<li>제3자 제공업체의 맞춤 광고를 한 번에 거부하려면 <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info/choices</a>를 이용할 수 있어요.</li>
+<li>브라우저 설정에서 쿠키 저장을 차단하거나 삭제할 수 있으며, 이 경우 찜·메모 같은 일부 저장 기능이 정상적으로 동작하지 않을 수 있어요.</li>
+</ul>
+<h3>5. 제휴 마케팅 링크</h3>
+<p>NIPPO에는 항공권·숙소·eSIM·교통 패스 등 예약 서비스로 이동하는 제휴 링크가 포함될 수 있어요. 이 링크를 통해 예약·구매가 이뤄지면 운영자가 수수료를 받을 수 있지만, 상품 가격과 이용 조건은 제휴사 페이지가 우선해요.</p>
+<h3>6. 개인정보의 보관과 문의</h3>
+<p>NIPPO는 운영자가 보관하는 개인정보가 없어요. 사이트 오류 제보·제휴 문의 등으로 <a href="https://github.com/yeeye0822-cmyk/nippo/issues/new" target="_blank" rel="noopener noreferrer">GitHub Issues</a>에 자발적으로 남긴 내용은 GitHub의 개인정보처리방침에 따라 처리되며, 공개 게시판에 표시될 수 있으니 개인정보는 적지 않는 것을 권장해요. 전용 도메인과 공식 문의 이메일이 준비되면 이 페이지에 안내할게요.</p>
+<h3>7. 방침의 변경</h3>
+<p>본 개인정보처리방침은 법령과 서비스 기능 변경에 따라 수정될 수 있으며, 변경 시 이 페이지에 시행일과 함께 게시해요.</p></div>
+</main>
+<footer class="doc-foot">
+  <nav aria-label="정책 및 문의 링크"><a href="./">홈</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><a href="contact.html">문의하기</a></nav>
+  <p>© NIPPO · Creator by hane · 일본 여행 정보는 참고용이며 가기 전에 공식 채널에서 최신 정보를 확인해 주세요.</p>
+</footer>
+</body>
+</html>

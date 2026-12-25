@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeeye0822-cmyk.github.io/nippo/sitemap.xml

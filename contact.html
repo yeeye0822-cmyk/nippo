@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>문의하기 · NIPPO</title>
+<meta name="description" content="NIPPO 문의하기 — 오류 제보, 제휴, 콘텐츠 제안을 GitHub Issues로 받습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://yeeye0822-cmyk.github.io/nippo/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NIPPO">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="문의하기 · NIPPO">
+<meta property="og:description" content="NIPPO 문의하기 — 오류 제보, 제휴, 콘텐츠 제안을 GitHub Issues로 받습니다.">
+<meta property="og:url" content="https://yeeye0822-cmyk.github.io/nippo/contact.html">
+<meta property="og:image" content="https://yeeye0822-cmyk.github.io/nippo/assets/home-tokyo-tower.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f7f8">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#10151b">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/nippo-icon.png">
+<style>
+:root{--bg:#f6f7f8;--surface:#ffffff;--ink:#1a222c;--muted:#5c6773;--line:#dde3e9;--accent:#cf3527;--accent-ink:#ffffff;--indigo:#24407c}
+@media (prefers-color-scheme:dark){:root{--bg:#10151b;--surface:#1a222c;--ink:#e9eef4;--muted:#9aa8b6;--line:#2a3542;--accent:#ff6a55;--accent-ink:#1a0f0c;--indigo:#8fb0e8}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),0px)}
+a{color:var(--indigo)}
+.doc-head{max-width:860px;margin:0 auto;padding:20px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.doc-brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.doc-brand img{width:38px;height:38px;border-radius:11px;box-shadow:0 1px 4px rgba(26,34,44,.16)}
+.doc-brand b{display:block;font-size:19px;font-weight:900;letter-spacing:.04em;line-height:1.1}
+.doc-brand small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+.doc-back{margin-left:auto;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);
+  border-radius:999px;background:var(--surface);color:var(--ink);font-size:13px;font-weight:700;text-decoration:none}
+.doc-back:hover{border-color:var(--accent)}
+.doc{max-width:860px;margin:0 auto;padding:8px 22px 40px}
+.doc-kicker{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--accent);margin-bottom:8px}
+.doc h1{margin:0 0 6px;font-size:30px;line-height:1.25;font-weight:800;letter-spacing:-.01em}
+.doc-updated{margin:0 0 18px;color:var(--muted);font-size:13px;font-weight:600}
+.policy-prose{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px;font-size:15px;line-height:1.75;font-weight:500;word-break:keep-all;overflow-wrap:anywhere}
+.policy-prose h3{margin:22px 0 6px;font-size:16px;font-weight:800;line-height:1.4}
+.policy-prose h3:first-child{margin-top:0}
+.policy-prose p{margin:0 0 10px;opacity:.92}
+.policy-prose p:last-child{margin-bottom:0}
+.policy-prose ul{margin:6px 0 10px;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.policy-prose li{opacity:.92}
+.policy-prose a{font-weight:700;text-underline-offset:2px}
+.policy-prose .policy-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;margin:4px 0 8px;
+  padding:12px 26px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-size:15.5px;font-weight:800;text-decoration:none}
+.policy-prose .policy-cta:hover{filter:brightness(1.06)}
+.policy-prose .policy-note{margin:12px 0 4px;padding:14px 16px;border-radius:13px;background:var(--bg);border:1px solid var(--line);font-size:14px;line-height:1.65}
+.policy-prose .policy-note > b{display:block;margin-bottom:4px;font-size:13px;color:var(--muted);letter-spacing:.02em}
+.policy-prose .policy-note ul{margin:0;padding-left:18px}
+.policy-prose .policy-meta{margin-top:14px;color:var(--muted);font-size:13px;font-weight:600;opacity:1}
+.doc-foot{max-width:860px;margin:0 auto;padding:18px 22px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;font-weight:600}
+.doc-foot nav{display:flex;flex-wrap:wrap;gap:4px 14px;margin-bottom:8px}
+.doc-foot a{color:var(--muted);text-decoration:none;font-weight:700;padding:6px 2px}
+.doc-foot a:hover{color:var(--ink);text-decoration:underline}
+.doc-foot p{margin:0}
+@media (max-width:600px){
+  .doc-head{padding:16px 16px}
+  .doc{padding:6px 14px 30px}
+  .doc h1{font-size:24px}
+  .policy-prose{padding:16px 15px;font-size:14px;line-height:1.7}
+  .policy-prose .policy-cta{display:flex;width:100%;padding:12px 16px}
+  .doc-foot{padding:16px 16px 32px}
+}
+</style>
+</head>
+<body>
+<header class="doc-head">
+  <a class="doc-brand" href="./" aria-label="NIPPO 홈"><img src="assets/nippo-icon-96.png" alt="" width="38" height="38"><span><b>NIPPO</b><small>일본에 대한 모든것</small></span></a>
+  <a class="doc-back" href="./">← 사이트로 돌아가기</a>
+</header>
+<main class="doc">
+  <span class="doc-kicker">CONTACT</span>
+  <h1>문의하기</h1>
+  <p class="doc-updated">오류 제보 · 제휴 · 콘텐츠 제안</p>
+  <div class="policy-prose"><p>사이트 오류 제보, 제휴·광고 문의, 콘텐츠 제안, 개선 의견을 모두 환영해요. 문의는 아래 GitHub Issues로 받고 있어요.</p>
+<p><a class="policy-cta" href="https://github.com/yeeye0822-cmyk/nippo/issues/new" target="_blank" rel="noopener noreferrer">📮 GitHub Issues에 문의 남기기</a></p>
+<div class="policy-note">
+<b>안내</b>
+<ul>
+<li>문의는 공개 게시판(GitHub Issues)에 접수돼요. GitHub 계정으로 누구나 남길 수 있고, 답변도 그곳에 공개돼요.</li>
+<li>오류 제보 시에는 <b>어떤 화면(메뉴)에서 · 무엇을 했을 때 · 어떤 기기/브라우저인지</b>를 함께 적어 주시면 큰 도움이 돼요.</li>
+<li>사이트에는 운영자의 개인 이메일·전화번호를 공개하지 않아요. 별도 전용 도메인과 공식 문의 이메일이 준비되면 이 페이지에 안내할게요.</li>
+</ul>
+</div>
+<h3>문의 유형 예시</h3>
+<ul>
+<li>🛠️ 오류 제보 — 정보가 틀렸거나 화면이 깨지는 곳</li>
+<li>🤝 제휴·광고 문의 — 여행·숙박·교통 관련 제휴 제안</li>
+<li>💡 콘텐츠 제안 — 다뤄 주면 좋겠는 여행지·주제</li>
+<li>✉️ 기타 의견</li>
+</ul>
+<p class="policy-meta">운영: NIPPO · Creator by hane</p></div>
+</main>
+<footer class="doc-foot">
+  <nav aria-label="정책 및 문의 링크"><a href="./">홈</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><a href="contact.html">문의하기</a></nav>
+  <p>© NIPPO · Creator by hane · 일본 여행 정보는 참고용이며 가기 전에 공식 채널에서 최신 정보를 확인해 주세요.</p>
+</footer>
+</body>
+</html>
